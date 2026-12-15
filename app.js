@@ -141,7 +141,7 @@ window.addEventListener('focus',()=>{if(parsedData)generateOrders()});
 
 
 /* Informe de stock: se genera exclusivamente tras confirmación de Firebase. */
-async async function showStockWhatsAppReport(stock){
+async function showStockWhatsAppReport(stock){
  let previous=null,receipts=[];
  try{
   const counts=await window.MontiCloud.listCounts();
